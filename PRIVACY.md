@@ -15,14 +15,15 @@ Effective: 8 December 2026
 - A file backup goes only where you put it (Drive, WhatsApp, email …). With a password it is locked with AES-256 encryption.
 - Google auto-backup stays encrypted in your own Google account under Google's rules. You can turn it off in the phone's settings.
 
-## Internet
-- The app uses the internet only to read a public file (`version.json` in this repository) to see whether a new version is out. None of your data is sent.
+## Internet and updates
+- The app uses the internet only to read a public file (`version.json` in this repository) to see whether a new version is out, and to download that new version from this repository's Releases. None of your data is sent.
+- The "install apps" permission is used only to open Android's own Update screen for this app's new version, and only after you tap Update.
 
 ## Feedback
 - Only what you write reaches us, through the WhatsApp or Gmail you choose, and only when you tap Send yourself.
 
 ## Permissions
-Notifications, exact alarms, calendar (optional), battery-saver exemption, start at boot, the photo or backup file you pick, and internet (update check only).
+Notifications, exact alarms, calendar (optional), battery-saver exemption, start at boot, the photo or backup file you pick, internet (update check and download only), and install apps (this app's own updates only).
 
 ## Ads and tracking
 No ads, analytics or tracking.

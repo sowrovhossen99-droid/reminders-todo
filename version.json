@@ -1,12 +1,20 @@
 {
-  "versionCode": 6,
-  "versionName": "2.2",
-  "minCode": 0,
-  "date": "2026-12-08",
-  "apk": "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest/download/RemindersToDo.apk",
-  "page": "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest",
-  "notes": {
-    "bn": ["WhatsApp ও Gmail দিয়ে মতামত পাঠানো", "নতুন ভার্সন এলে অ্যাপ নিজেই জানাবে", "প্রাইভেসি পলিসি হালনাগাদ"],
-    "en": ["Send feedback through WhatsApp or Gmail", "The app tells you when a new version is out", "Updated privacy policy"]
-  }
+    "versionCode":  7,
+    "versionName":  "2.3",
+    "minCode":  0,
+    "date":  "2026-12-08",
+    "apk":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest/download/RemindersToDo.apk",
+    "page":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest",
+    "notes":  {
+                  "bn":  [
+                             "অ্যাপের ভেতরেই নতুন ভার্সন ডাউনলোড, শেষে শুধু Update চাপলেই হবে",
+                             "ডাউনলোডের অগ্রগতি দেখা যায়, চাইলে বাতিল করা যায়",
+                             "প্রাইভেসি পলিসি হালনাগাদ"
+                         ],
+                  "en":  [
+                             "New versions download inside the app, then just tap Update",
+                             "See download progress, cancel any time",
+                             "Updated privacy policy"
+                         ]
+              }
 }
