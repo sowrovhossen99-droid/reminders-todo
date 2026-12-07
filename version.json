@@ -1,20 +1,24 @@
 {
-    "versionCode":  7,
-    "versionName":  "2.3",
+    "versionCode":  8,
+    "versionName":  "2.4",
     "minCode":  0,
     "date":  "2026-12-08",
     "apk":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest/download/RemindersToDo.apk",
     "page":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest",
     "notes":  {
                   "bn":  [
-                             "অ্যাপের ভেতরেই নতুন ভার্সন ডাউনলোড, শেষে শুধু Update চাপলেই হবে",
-                             "ডাউনলোডের অগ্রগতি দেখা যায়, চাইলে বাতিল করা যায়",
-                             "প্রাইভেসি পলিসি হালনাগাদ"
+                             "নতুন কল রিমাইন্ডার: কন্ট্যাক্ট থেকে নাম্বার বেছে নিন, তারিখ আর নির্দিষ্ট সময় দিন",
+                             "অ্যাপ থেকেই সরাসরি কল, সাথে WhatsApp ও SMS",
+                             "নোটিফিকেশনে কল, স্নুজ ও সম্পন্ন বাটন; মিস হওয়া কল আলাদা দেখায়",
+                             "গেস্ট মোড: সাইন ইন না করেই অ্যাপ দেখে নিন",
+                             "রিমাইন্ডার থেকে টু-ডুতে যাওয়া এখন আরও দ্রুত, নিচের বার আর সরে যায় না"
                          ],
                   "en":  [
-                             "New versions download inside the app, then just tap Update",
-                             "See download progress, cancel any time",
-                             "Updated privacy policy"
+                             "New call reminders: pick a number from contacts, set a date and exact time",
+                             "Call straight from the app, plus WhatsApp and SMS",
+                             "Call, Snooze and Done buttons on the notification; missed calls shown separately",
+                             "Guest mode: look around the app without signing in",
+                             "Faster switch from Reminders to To-Do, bottom bar no longer slips away"
                          ]
               }
 }
