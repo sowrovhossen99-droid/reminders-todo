@@ -1,24 +1,16 @@
 {
-    "versionCode":  8,
-    "versionName":  "2.4",
+    "versionCode":  9,
+    "versionName":  "2.5",
     "minCode":  0,
     "date":  "2026-12-08",
     "apk":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest/download/RemindersToDo.apk",
     "page":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest",
     "notes":  {
                   "bn":  [
-                             "নতুন কল রিমাইন্ডার: কন্ট্যাক্ট থেকে নাম্বার বেছে নিন, তারিখ আর নির্দিষ্ট সময় দিন",
-                             "অ্যাপ থেকেই সরাসরি কল, সাথে WhatsApp ও SMS",
-                             "নোটিফিকেশনে কল, স্নুজ ও সম্পন্ন বাটন; মিস হওয়া কল আলাদা দেখায়",
-                             "গেস্ট মোড: সাইন ইন না করেই অ্যাপ দেখে নিন",
-                             "রিমাইন্ডার থেকে টু-ডুতে যাওয়া এখন আরও দ্রুত, নিচের বার আর সরে যায় না"
+                             "নতুন: ভয়েস রিমাইন্ডার — নির্দিষ্ট সময়ে অ্যালার্মের মতো কণ্ঠে মনে করিয়ে দেবে। নিজের কণ্ঠে রেকর্ড করুন, অথবা ২টি পুরুষ (ভারী/হালকা) ও ২টি নারী কণ্ঠ বাছুন। প্রতিটির জন্য পুরো স্ক্রিন অ্যালার্ম বা কাজে বাধা না দেওয়া ছোট পপআপ, আর আলাদা চালু/বন্ধ। কল রিমাইন্ডারে পরীক্ষামূলক কল রেকর্ডিং: কলের সময় ভাসমান বাটন বা অ্যাপ থেকে দেওয়া কল নিজে থেকে রেকর্ড; রেকর্ডিং থাকে আপনার বাছা ফোল্ডারে, অ্যাপে শুনুন/নাম বদলান/মুছুন। কল ও ভয়েস সেকশন এখন মোছা যায় না, শুধু লুকানো যায়।"
                          ],
                   "en":  [
-                             "New call reminders: pick a number from contacts, set a date and exact time",
-                             "Call straight from the app, plus WhatsApp and SMS",
-                             "Call, Snooze and Done buttons on the notification; missed calls shown separately",
-                             "Guest mode: look around the app without signing in",
-                             "Faster switch from Reminders to To-Do, bottom bar no longer slips away"
+                             "New: voice reminders — a spoken, alarm-style reminder at the time you set. Record your own voice, or pick one of 2 male (deep/light) and 2 female voices. Each one can fill the screen like an alarm or come as a small pop-up that doesn\u0027t interrupt you, with its own on/off switch. Experimental call recording in call reminders: a floating button during calls, or automatic recording for calls placed from the app; recordings stay in a folder you choose, and you can play, rename or delete them in the app. The calls and voice sections can now only be hidden, not deleted."
                          ]
               }
 }
