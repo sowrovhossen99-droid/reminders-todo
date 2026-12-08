@@ -6,6 +6,8 @@ Effective: 8 December 2026
 - What you type: name, username, mobile number, email, address, profile photo.
 - Subscriptions, dates, reminders, to-dos, notes, amounts and payment method. For a card, only the last 4 digits.
 - Call reminders: the name and number you choose (typed or picked from contacts), date, time and note.
+- Voice reminders: the title, the words to be spoken, date, time and choices. A voice you record yourself is kept as a sound file inside the app on your phone, and is deleted with the reminder.
+- Call recordings (experimental, off until you turn it on): saved only in the phone folder you choose. The app lists, plays, renames and deletes them there; they are never uploaded or sent anywhere.
 - Your choices: theme, colours, language, notification time.
 
 ## Where it is kept
@@ -24,7 +26,7 @@ Effective: 8 December 2026
 - Only what you write reaches us, through the WhatsApp or Gmail you choose, and only when you tap Send yourself.
 
 ## Permissions
-Notifications, exact alarms, contacts (optional, only to pick a number for a call reminder; the contact list is not copied or sent anywhere), phone calls (optional, only to start a call you tap), calendar (optional), battery-saver exemption, start at boot, the photo or backup file you pick, internet (update check and download only), and install apps (this app's own updates only).
+Notifications, exact alarms, contacts (optional, only to pick a number for a call reminder; the contact list is not copied or sent anywhere), phone calls (optional, only to start a call you tap), calendar (optional), microphone (optional, only to record your own voice reminder or a call you choose to record), phone state (optional, only to know when a call starts and ends for call recording; numbers and call logs are not read), show over other apps and full-screen alarms (optional, so a voice reminder can fill the screen and the record button can float during a call), battery-saver exemption, start at boot, the photo or backup file you pick, internet (update check and download only), and install apps (this app's own updates only).
 
 ## Guest mode
 - In guest mode nothing is saved; everything is gone when you leave or close the app.
