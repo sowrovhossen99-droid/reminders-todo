@@ -1,16 +1,26 @@
 {
-    "versionCode":  9,
-    "versionName":  "2.5",
+    "versionCode":  10,
+    "versionName":  "2.6",
     "minCode":  0,
     "date":  "2026-12-08",
     "apk":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest/download/RemindersToDo.apk",
     "page":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest",
     "notes":  {
                   "bn":  [
-                             "নতুন: ভয়েস রিমাইন্ডার — নির্দিষ্ট সময়ে অ্যালার্মের মতো কণ্ঠে মনে করিয়ে দেবে। নিজের কণ্ঠে রেকর্ড করুন, অথবা ২টি পুরুষ (ভারী/হালকা) ও ২টি নারী কণ্ঠ বাছুন। প্রতিটির জন্য পুরো স্ক্রিন অ্যালার্ম বা কাজে বাধা না দেওয়া ছোট পপআপ, আর আলাদা চালু/বন্ধ। কল রিমাইন্ডারে পরীক্ষামূলক কল রেকর্ডিং: কলের সময় ভাসমান বাটন বা অ্যাপ থেকে দেওয়া কল নিজে থেকে রেকর্ড; রেকর্ডিং থাকে আপনার বাছা ফোল্ডারে, অ্যাপে শুনুন/নাম বদলান/মুছুন। কল ও ভয়েস সেকশন এখন মোছা যায় না, শুধু লুকানো যায়।"
+                             "সব অনুমতি এখন এক জায়গায়: সেটিংস › অ্যাকাউন্টস › অনুমতি",
+                             "ফোন ঘুমিয়ে বা লক থাকলেও রিমাইন্ডার ঠিক সময়ে আসবে, স্ক্রিন জ্বলে উঠবে (সেটিংসে চালু/বন্ধ করা যায়)",
+                             "কল রেকর্ডিং সরিয়ে দেওয়া হয়েছে, অনুমতিও কমানো হয়েছে",
+                             "আপডেট এখন ব্রাউজারে নামে",
+                             "নতুন অ্যাকাউন্ট একদম খালি; ডেমোতে সবকিছুর নমুনা, আর ডেমোতে নিজের বানানো জিনিস সাইন-ইন করলে অ্যাকাউন্টে চলে যায়",
+                             "প্রথমবার খুললে প্রাইভেসি এক নজরে"
                          ],
                   "en":  [
-                             "New: voice reminders — a spoken, alarm-style reminder at the time you set. Record your own voice, or pick one of 2 male (deep/light) and 2 female voices. Each one can fill the screen like an alarm or come as a small pop-up that doesn\u0027t interrupt you, with its own on/off switch. Experimental call recording in call reminders: a floating button during calls, or automatic recording for calls placed from the app; recordings stay in a folder you choose, and you can play, rename or delete them in the app. The calls and voice sections can now only be hidden, not deleted."
+                             "All permissions in one place: Settings › Accounts › Permissions",
+                             "Reminders arrive on time even when the phone is asleep or locked, and the screen lights up (can be turned off in Settings)",
+                             "Call recording removed, fewer permissions",
+                             "Updates now download in the browser",
+                             "New accounts start empty; the demo has a sample of everything, and items you create in the demo move to your account when you sign in",
+                             "Privacy at a glance on first open"
                          ]
               }
 }
