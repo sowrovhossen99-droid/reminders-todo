@@ -1,26 +1,32 @@
 {
-    "versionCode":  10,
-    "versionName":  "2.6",
+    "versionCode":  11,
+    "versionName":  "2.7",
     "minCode":  0,
-    "date":  "2026-12-08",
+    "date":  "2026-12-09",
     "apk":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest/download/RemindersToDo.apk",
     "page":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest",
     "notes":  {
                   "bn":  [
-                             "সব অনুমতি এখন এক জায়গায়: সেটিংস › অ্যাকাউন্টস › অনুমতি",
-                             "ফোন ঘুমিয়ে বা লক থাকলেও রিমাইন্ডার ঠিক সময়ে আসবে, স্ক্রিন জ্বলে উঠবে (সেটিংসে চালু/বন্ধ করা যায়)",
-                             "কল রেকর্ডিং সরিয়ে দেওয়া হয়েছে, অনুমতিও কমানো হয়েছে",
-                             "আপডেট এখন ব্রাউজারে নামে",
-                             "নতুন অ্যাকাউন্ট একদম খালি; ডেমোতে সবকিছুর নমুনা, আর ডেমোতে নিজের বানানো জিনিস সাইন-ইন করলে অ্যাকাউন্টে চলে যায়",
-                             "প্রথমবার খুললে প্রাইভেসি এক নজরে"
+                             "নতুন প্রোফাইল হেডার: ইমেইল/ফোন/ঠিকানা একে একে ঘোরে, কোণে ছোট নাম-ছবির পিল, ছবিতে ট্যাপ করলে উপরে যায়",
+                             "হোমের \"সামনে যা আসছে\" এখন ৭ দিনের মধ্যের সব কিছু একে একে দেখায়, সোয়াইপ করা যায়",
+                             "হোমের সেকশন তিন রকমে সাজানো যায়: বড় টাইল, তালিকা, ছোট আইকন",
+                             "লাইট মোডে পেছনের রং বাছাই, নিজের পছন্দের রংও",
+                             "হেডারে নরম বৃত্ত, নিচের মেনুর আইকন রঙিন, + বাটনে হালকা আলো",
+                             "ভয়েস অ্যালার্মের স্ক্রিন থিমের রঙে, শুধু টোন বা টোনের পর ভয়েস বাছাই",
+                             "ফোন ঘুমিয়ে থাকলেও ভয়েস অ্যালার্ম পুরো স্ক্রিনে খোলে",
+                             "নতুন ইনস্টলে ইংরেজি আর লাইট থিম দিয়ে শুরু, ডেমো বাটন আরও স্পষ্ট",
+                             "পিঞ্চ জুম বন্ধ, পাশের দাগ ঠিক করা হয়েছে"
                          ],
                   "en":  [
-                             "All permissions in one place: Settings › Accounts › Permissions",
-                             "Reminders arrive on time even when the phone is asleep or locked, and the screen lights up (can be turned off in Settings)",
-                             "Call recording removed, fewer permissions",
-                             "Updates now download in the browser",
-                             "New accounts start empty; the demo has a sample of everything, and items you create in the demo move to your account when you sign in",
-                             "Privacy at a glance on first open"
+                             "New profile header: email/phone/address rotate in one slot, a small name-and-photo pill in the corner, tap the photo to jump back up",
+                             "Home \"Coming up next\" now cycles through everything due within 7 days, swipeable",
+                             "Home sections in three layouts: large tiles, list, compact icons",
+                             "Background colours for light mode, plus a custom colour",
+                             "Soft header circles, filled nav icons, gentle glow on the + button",
+                             "Voice alarm screen follows your theme; choose tone only or tone then voice",
+                             "Voice alarm opens full screen even when the phone is asleep",
+                             "New installs start in English with the Light theme; clearer demo button",
+                             "Pinch zoom off; side stripes fixed"
                          ]
               }
 }
