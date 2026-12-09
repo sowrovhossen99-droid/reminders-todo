@@ -1,32 +1,32 @@
 {
-    "versionCode":  11,
-    "versionName":  "2.7",
+    "versionCode":  12,
+    "versionName":  "2.8",
     "minCode":  0,
-    "date":  "2026-12-09",
+    "date":  "2026-12-10",
     "apk":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest/download/RemindersToDo.apk",
     "page":  "https://github.com/sowrovhossen99-droid/reminders-todo/releases/latest",
     "notes":  {
                   "bn":  [
-                             "নতুন প্রোফাইল হেডার: ইমেইল/ফোন/ঠিকানা একে একে ঘোরে, কোণে ছোট নাম-ছবির পিল, ছবিতে ট্যাপ করলে উপরে যায়",
-                             "হোমের \"সামনে যা আসছে\" এখন ৭ দিনের মধ্যের সব কিছু একে একে দেখায়, সোয়াইপ করা যায়",
-                             "হোমের সেকশন তিন রকমে সাজানো যায়: বড় টাইল, তালিকা, ছোট আইকন",
-                             "লাইট মোডে পেছনের রং বাছাই, নিজের পছন্দের রংও",
-                             "হেডারে নরম বৃত্ত, নিচের মেনুর আইকন রঙিন, + বাটনে হালকা আলো",
-                             "ভয়েস অ্যালার্মের স্ক্রিন থিমের রঙে, শুধু টোন বা টোনের পর ভয়েস বাছাই",
-                             "ফোন ঘুমিয়ে থাকলেও ভয়েস অ্যালার্ম পুরো স্ক্রিনে খোলে",
-                             "নতুন ইনস্টলে ইংরেজি আর লাইট থিম দিয়ে শুরু, ডেমো বাটন আরও স্পষ্ট",
-                             "পিঞ্চ জুম বন্ধ, পাশের দাগ ঠিক করা হয়েছে"
+                             "প্রতিটি আইটেমে নিজের নোট: লেখা, চেকলিস্ট, লিংক আর ফাইল (প্রতিটি ২৫ MB পর্যন্ত)",
+                             "কার্ডের 📝 চাপলে সুন্দর পড়ার ভিউ; এডিট শুধু আইটেমের ভেতর থেকে",
+                             "নোট লক: অ্যাপের নিজের PIN বা ফোনের লক, আঙুলের ছাপ, সেকশন অনুযায়ী আলাদা PIN",
+                             "চাইলে সেটিংস › নোট ও ফাইল পাতাতেও লক",
+                             "রিমাইন্ডারে নোট থাকলে জানায়, নোটিফিকেশন থেকে সরাসরি \u0027নোট দেখুন\u0027",
+                             "লক করা নোটে নোট+তালা আইকন",
+                             "আপডেট আবার অ্যাপের ভেতরেই নামে, ব্রাউজার লাগে না",
+                             "সব জায়গায় তারিখ আগে দিন, তারপর মাস, তারপর বছর",
+                             "কল কার্ডে আসল WhatsApp আইকন"
                          ],
                   "en":  [
-                             "New profile header: email/phone/address rotate in one slot, a small name-and-photo pill in the corner, tap the photo to jump back up",
-                             "Home \"Coming up next\" now cycles through everything due within 7 days, swipeable",
-                             "Home sections in three layouts: large tiles, list, compact icons",
-                             "Background colours for light mode, plus a custom colour",
-                             "Soft header circles, filled nav icons, gentle glow on the + button",
-                             "Voice alarm screen follows your theme; choose tone only or tone then voice",
-                             "Voice alarm opens full screen even when the phone is asleep",
-                             "New installs start in English with the Light theme; clearer demo button",
-                             "Pinch zoom off; side stripes fixed"
+                             "Every item gets its own note: text, checklists, links and files (up to 25 MB each)",
+                             "Tap 📝 on a card for a clean reading view; edit only inside the item",
+                             "Note lock: the app\u0027s own PIN or the phone lock, fingerprint, a section\u0027s own PIN",
+                             "Optional lock on Settings › Notes \u0026 files",
+                             "Reminders mention a note; \u0027View note\u0027 right from the notification",
+                             "Locked notes show a note + lock icon",
+                             "Updates download inside the app again, no browser needed",
+                             "Dates everywhere show day, then month, then year",
+                             "Real WhatsApp icon on call cards"
                          ]
               }
 }
